@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Image Generator</title>
+  </head>
+  <body justify-content="center" align-item="center">
+    <h1>AI Image Generator</h1>
+    <input type="text" id="textprompt" placeholder="Enter prompt" />
+    <button id="createimgbtn">Create Image</button>
+    <button id="downloadbtn">Download</button>
+    <button id="copybtn">Copy Base64</button>
+
+    <div id="outputdiv" style="display: none">
+      <img id="image" alt="Generated" style="max-width: 50%" />
+    </div>
+
+    <script src="ai.js"></script>
+  </body>
+</html>
